@@ -1,0 +1,9 @@
+# Git decide el salto de línea de los archivos de texto...
+* text=auto
+# ...pero los scripts de Linux SIEMPRE con LF (con CRLF bash falla) y los de Windows con CRLF
+*.sh  text eol=lf
+*.bat text eol=crlf
+# Binarios
+*.jar binary
+*.zip binary
+*.gz  binary

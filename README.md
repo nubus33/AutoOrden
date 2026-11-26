@@ -9,6 +9,21 @@ Herramienta de consola en Java que mantiene ordenada la carpeta de Descargas (o 
 - **Nunca sobrescribe ni borra** archivos del usuario y todo se puede **deshacer**.
 - Incluye un **benchmark** que compara la versión secuencial con la paralela.
 
+## Descargar y usar (sin programar)
+
+No hace falta instalar Java: va incluido en la descarga.
+
+| Sistema | Descarga | Cómo se usa |
+|---|---|---|
+| Windows | [AutoOrden-windows.zip](https://github.com/nubus33/AutoOrden/releases/latest/download/AutoOrden-windows.zip) | Descomprímelo y haz doble clic en `1 - Vigilar Descargas.bat`, `2 - Ordenar Descargas ahora.bat` o `3 - Deshacer.bat` |
+| Linux | [AutoOrden-linux.tar.gz](https://github.com/nubus33/AutoOrden/releases/latest/download/AutoOrden-linux.tar.gz) | Descomprímelo, abre una terminal en la carpeta y ejecuta `./instalar.sh`. Aparece en el menú de aplicaciones |
+
+Todas las versiones están en [Releases](https://github.com/nubus33/AutoOrden/releases). Cada descarga incluye un `LEEME.txt` con las instrucciones.
+
+> En Windows, la primera vez puede salir "Windows protegió su PC" porque el programa no está firmado: pulsa *Más información → Ejecutar de todas formas*.
+
+El resto de este documento es para quien quiera compilarlo o estudiar el código.
+
 ## Requisitos
 
 | Requisito | Versión | Obligatorio |
@@ -150,3 +165,7 @@ Conclusión: el cálculo de hashes escala casi linealmente hasta 8 trabajadores.
 - Para archivos muy grandes (varios GB) el hash tarda varios segundos.
 - La detección de "descarga terminada" se basa en extensiones temporales y en que el tamaño sea estable.
 - `deshacer` no elimina las miniaturas generadas.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Roberto Becerra Naranjo. Puedes usarlo, modificarlo y compartirlo libremente manteniendo el aviso de autoría.

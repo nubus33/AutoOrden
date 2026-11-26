@@ -1,0 +1,29 @@
+AutoOrden - ordena tu carpeta de Descargas automáticamente
+==========================================================
+
+No hay que instalar nada. Doble clic en:
+
+  1 - Vigilar Descargas.bat
+      Se queda abierto y ordena cada archivo nuevo en cuanto termina de descargarse.
+      Para cerrarlo, escribe  salir  y pulsa Enter.
+
+  2 - Ordenar Descargas ahora.bat
+      Ordena de una vez todo lo que ya tienes en Descargas.
+      Primero te enseña lo que hará y después te pide confirmación (s/n).
+
+  3 - Deshacer.bat
+      Lo devuelve todo a como estaba.
+
+Qué hace:
+  - Crea dentro de Descargas carpetas como Imagenes, Videos, PDF, Documentos...
+  - Los archivos repetidos (mismo contenido) van a la carpeta Duplicados.
+    NO BORRA NADA: tú decides si los borras.
+  - Nunca sobrescribe un archivo: si ya existe, lo renombra como "foto (1).jpg".
+  - No toca las descargas que aún están a medias.
+
+Que arranque solo al encender el PC (opcional):
+  1. Pulsa Windows + R, escribe  shell:startup  y pulsa Enter.
+  2. Crea ahí un acceso directo a "1 - Vigilar Descargas.bat".
+
+Si Windows avisa de "Windows protegió su PC": Más información > Ejecutar de todas formas
+(sale porque el programa no está firmado digitalmente).

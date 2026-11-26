@@ -1,0 +1,14 @@
+# Compilación y empaquetado
+target/
+dist/
+out/
+
+# IDE
+.idea/
+*.iml
+
+# Datos de prueba y carpetas de demostración
+pruebas/
+demo/
+demo_descargas/
+.autoorden/

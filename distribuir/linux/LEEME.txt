@@ -1,0 +1,40 @@
+AutoOrden para Linux - ordena tu carpeta de Descargas automáticamente
+=====================================================================
+
+No hace falta instalar Java: ya va incluido.
+
+INSTALAR (una sola vez)
+  Abre una terminal en esta carpeta y escribe:
+      ./instalar.sh
+  No necesita sudo: se instala solo para tu usuario.
+  Después busca "AutoOrden" en el menú de aplicaciones.
+
+USARLO
+  AutoOrden: vigilar Descargas
+      Se queda abierto y ordena cada archivo nuevo en cuanto termina de descargarse.
+      Para cerrarlo, escribe  salir  y pulsa Enter.
+
+  AutoOrden: ordenar Descargas ahora
+      Ordena de una vez todo lo que ya tienes en Descargas.
+      Primero te enseña lo que hará y después te pide confirmación (s/n).
+
+  AutoOrden: deshacer
+      Lo devuelve todo a como estaba.
+
+  Sin instalar también funciona: ./vigilar-descargas.sh, ./ordenar-descargas.sh, ./deshacer.sh
+  Desde la terminal (ya instalado):  autoorden ayuda
+
+QUÉ HACE
+  - Crea dentro de Descargas carpetas como Imagenes, Videos, PDF, Documentos...
+  - Los archivos repetidos (mismo contenido) van a la carpeta Duplicados.
+    NO BORRA NADA: tú decides si los borras.
+  - Nunca sobrescribe un archivo: si ya existe, lo renombra como "foto (1).jpg".
+  - No toca las descargas que aún están a medias.
+  - Si tienes ffmpeg instalado, saca una miniatura de cada vídeo.
+
+QUE ARRANQUE SOLO AL ENCENDER EL PC (opcional)
+      mkdir -p ~/.config/autostart
+      cp ~/.local/share/applications/autoorden-vigilar.desktop ~/.config/autostart/
+
+DESINSTALAR
+      ~/.local/share/autoorden/desinstalar.sh

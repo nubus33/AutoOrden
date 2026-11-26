@@ -35,6 +35,17 @@ cp src/main/resources/reglas.properties out/      # en Windows: copy src\main\re
 java -cp out org.example.Main ayuda
 ```
 
+## Versión para usuarios sin Java (Windows y Linux)
+
+Se puede empaquetar el programa con Java incluido usando `jpackage`, para que lo use alguien que no programa. Hay que generarlo en el mismo sistema operativo en el que se va a usar.
+
+| Sistema | Cómo generarlo | Resultado | Qué hace el usuario |
+|---|---|---|---|
+| Windows | `mvn package` y doble clic en `distribuir\crear_exe.bat` | Carpeta `dist\AutoOrden` con `AutoOrden.exe` | Doble clic en los `.bat` (ver `LEEME.txt`) |
+| Linux | `mvn package` y `bash distribuir/crear_linux.sh` | `dist/AutoOrden-linux.tar.gz` | Lo descomprime y ejecuta `./instalar.sh` |
+
+En Linux, `instalar.sh` no necesita `sudo`: instala el programa en `~/.local/share/autoorden`, crea el comando `autoorden` y añade tres accesos al menú de aplicaciones (vigilar, ordenar ahora y deshacer). Detecta la carpeta de Descargas real del usuario (`~/Descargas` en un sistema en español). Para quitarlo: `~/.local/share/autoorden/desinstalar.sh`.
+
 ## Uso
 
 ```
